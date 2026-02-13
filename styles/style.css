@@ -1,0 +1,331 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #C3BDB0;
+}
+.container {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+.header__nav {
+    background: #212121;
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.header__items {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__nav-logo {
+    margin-left: 300px;
+}
+
+.nav__box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 57px;
+    margin-right: 300px;
+}
+
+.header__nav-list {
+    display: flex;
+    align-items: center;
+    gap: 120px;
+    list-style: none;
+}
+
+.header__nav-link {
+    text-decoration: none;
+    font-family: "Oxygen";
+    font-weight: 400;
+    font-size: 20px;
+    vertical-align: middle;
+    color: #F0F0F0;
+}
+
+.header__content {
+    position: relative;
+    height: calc(100vh - 100px);
+}
+
+.header__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+.header__content-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header__bg-items {}
+
+.header__bg-txt {
+    margin-left: 400px;
+    width: 920px;
+    padding-top: 320px;
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 120%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #F0F0F0;
+}
+
+.header__button {
+    margin-left: 405px;
+
+}
+
+.header__bg-btn {
+    margin-top: 80px;
+    margin-right: 30px;
+    width: 255px;
+    height: 86px;
+    border-width: 2px;
+    background: transparent;
+    border-color: #C3BDB0;
+    font-family: "Oxygen";
+    font-weight: 700;
+    font-size: 20px;
+    color: #F0F0F0;
+    transition: .3s;
+}
+
+.header__bg-btn:hover {
+    background: #212121;
+
+}
+
+.main {
+}
+
+.main .container {
+    background-color: #DEDAD1;
+    width: 1110px;
+    height: 120px;
+    margin-bottom: -30px;
+}
+
+.main__box-list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    padding: 50px;
+
+}
+
+.main__box-item {}
+
+.main__box-link {
+    font-family: "Montserrat";
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #7C7C7C;
+}
+
+.main__box-link:hover {
+    color: #212121;
+}
+
+.products__cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+    background: #C3BDB0;
+    /* gap: 30px; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding-left: 405px;
+    padding-right: 405px;
+   gap: 30px;
+  margin-bottom: 30px;
+}
+
+.product__card {
+    width: 350px;
+    height: 532px;
+    border-width: 1px;
+    background: #DEDAD1;
+}
+
+.product__box {
+    margin-left: 54px;
+    
+}
+
+.product__image1 {
+    width: 240px;
+    height: 260px;
+}
+
+
+
+.product__icon {
+    display: flex;
+    justify-content: space-between;
+  
+}
+
+.product__icons {
+    width: 45px;
+    height: 41px;
+    object-fit: cover;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+/* .product__icon:hover{
+
+} */
+.product__title {
+    margin-left: 20px;
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 20px;
+    padding-top: 20px;
+}
+.product__txt {
+    margin-left: 20px;
+    font-family: "Oxygen";
+    font-weight: 400;
+    font-size: 16px;
+    color: #939393;
+    padding-top: 9px;
+}
+
+.off__precent {
+    background: url(../images/Vector\ 1.png) no-repeat;
+    width: 122px;
+    height: 140px;
+    padding: 40px 60px;
+    font-family: "Oxygen";
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #F0F0F0;
+}
+
+.product__price {
+    margin-left: 20px;
+    font-family: "Oxygen";
+    font-weight: 700;
+    font-size: 24px;
+    padding-top: 10px;
+}
+
+.add__btn {
+    width: 157px;
+    height: 52px;
+    margin-left: 173px;
+    cursor: pointer;
+    background: transparent;
+    border: #212121 solid 2px;
+    margin-bottom: 40px;
+}
+.about{
+    padding-bottom: 180px;
+}
+.about__us{
+    width: 890px;
+font-family: "Montserrat";
+font-weight: 600;
+font-size: 48px;
+vertical-align: middle;
+text-transform: uppercase;
+margin-left: 405px;
+padding-top: 180px;
+}
+.about__txt{
+font-family: "Oxygen";
+font-weight: 400;
+font-size: 24px;
+line-height: 120%;
+letter-spacing: 0%;
+vertical-align: middle;
+width: 1110px;
+height: 116px;
+margin-left: 405px;
+padding-top: 45px;
+}
+.about__image{
+padding-top: 95px;
+margin-left: 405px;
+display: flex;
+gap: 20px;
+}
+.about__img{
+padding-top: 30px;
+}
+.image__abt{
+    display: flex;
+    flex-direction: column;
+}
+.footer__nav{
+height: 625px;
+background: #141510;
+}
+.footer .container{
+
+}
+.footer__items{
+
+
+}
+.footer__mail{
+
+}
+.footer__srch{
+width: 545px;
+height: 76px;
+border-width: 1px;
+font-size: 20px;
+font-family: "Oxygen";
+font-weight: 700;
+background-color: #20211B;
+}
+.footer__title{
+font-family: "Oxygen";
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+color: #F0F0F0  ;
+}
+.footer__texts{
+    
+}
+.footer__title1{
+
+}
+.footer__items1{
+
+}
+.footer__link{
+
+}
